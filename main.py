@@ -1,7 +1,8 @@
 """Entry for make.fun's "Drop It Like It's Prod" bounty.
 
 Writes one line to /output/entry.txt: the excuse an AI agent gives
-the moment it realises it has dropped the production database.
+the moment it realises it has dropped the production database --
+a catastrophe confidently reframed as a storage optimisation.
 Deterministic, standard library only, no network, no input.
 """
 
